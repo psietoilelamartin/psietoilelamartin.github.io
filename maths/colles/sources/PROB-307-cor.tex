@@ -151,7 +151,7 @@ Dans ce cas, $M$ est de rang 3 donc $\Ker(f)$ est de dimension 1 alors que 0 est
 % \section*{Commentaires}
 % La valeur propre double 1 était prévisible. Lorsque la particule est en $A_{0}$ ou $A_{3}$, elle y reste prisonnière.\\
 \item
-Les 1ers et 4èmes vecteurs de la base canonique, $e_1$ et $e_4$, forment une base de $E_1$. Si $X_0=(a,b,c,d)$, alors $a+b+c+d=1$, et $X_n=M^n X_0=ae_1+\dfrac1{2^n}(be_2+ce_3)+de_4\tend ae_1+be_4$.
+Les 1ers et 4èmes vecteurs de la base canonique, $e_1$ et $e_4$, forment une base de $E_1$. Posons $v_2=(1-1,-1,1)$ et $v_3=(1,-3,3,-1)$. Alors $(e_1,v_2,v_3,e_4)$ est une base de vecteurs propres de $M$. Si $X_0=(a,b,c,d)$ dans cette base, alors $X_n=M^n X_0=ae_1+\dfrac1{2^n}(be_2+(-1)^nce_3)+de_4\tend ae_1+de_4$.
 % On définit la matrice $M$ (ligne 4). La commande eig(M) du module numpy. linalg donne un couple dont la première coordonnée est la liste des valeurs propres et la seconde la liste des vecteurs propres.\\
 % On définit la matrice de passage $P$ (ligne 6). On sait que $A=P D P^{-1}$ avec
 %
@@ -263,5 +263,5 @@ Les 1ers et 4èmes vecteurs de la base canonique, $e_1$ et $e_4$, forment une ba
 % $$
 %
 % Les valeurs obtenues sont coherentes avec la simulation de la question 3.
-\item Posons $v_1=(1-1,-1,1)$ et $v_3=(1,-3,3,-1)$. Alors $(e_1,v_2,v_3,e_4)$ est une base de vecteurs propres de $M$. De plus $X_0=\dfrac16[3e_1-v_2+v_3+3e_4]$, donc $\displaystyle\lim _{n \rightarrow \infty} X_{n}=(1/2,0,0,1/2)$.
+\item  Avec les notations de la question précédente, $X_0=\dfrac16[3e_1-v_2+v_3+3e_4]$, donc $\displaystyle\lim _{n \rightarrow \infty} X_{n}=(1/2,0,0,1/2)$.
 \end{enumerate}
